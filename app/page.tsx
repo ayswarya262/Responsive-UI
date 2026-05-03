@@ -3,7 +3,7 @@ import HeroSection from "./components/sections/HeroSection";
 import FeaturesSection from "./components/sections/FeatureSection";
 import AboutSection from "./components/sections/AboutSection";
 import TestimonialsSection from "./components/sections/TestimonialsSection";
-import Contact from "./components/sections/Contact";
+import Contact from "./components/sections/Contacts";
 import ContactSection from "./components/sections/ContactSection";
 import Footer from "./components/layout/Footer";
 

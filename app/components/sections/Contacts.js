@@ -6,7 +6,7 @@ import SectionHeader from "../ui/SectionHeader";
 export default function ContactSection() {
   return (
     <section
-      id="contact"
+      id="contacts"
       className="bg-gradient-to-r from-purple-700  text-white py-20 px-6"
     >
       <div className="max-w-5xl mx-auto text-center">
